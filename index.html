@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang cá nhân của Thắng</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #f0f2f5;
+        }
+
+        .container {
+            text-align: center;
+            background-color: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            max-width: 400px;
+            width: 90%;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #fff;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            margin: 10px 0;
+            font-size: 24px;
+            color: #333;
+        }
+
+        .quote {
+            font-style: italic;
+            color: #555;
+            margin-bottom: 30px;
+            line-height: 1.5;
+        }
+
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .link-button {
+            display: block;
+            padding: 15px;
+            text-decoration: none;
+            color: white;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .link-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+        }
+
+        .fb { background-color: #1877F2; }
+        .tt { background-color: #000000; }
+        .yt { background-color: #FF0000; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="1314.jpg" alt="Thắng" class="profile-img">
+        
+        <h1>Thắng</h1>
+        
+        <p class="quote">"Đừng chờ đợi cơ hội, hãy tự tạo ra nó. Sống hết mình với đam mê!"</p>
+
+        <div class="links">
+            <a href="https://www.facebook.com/share/1AV9TNpzGW/" class="link-button fb" target="_blank">Facebook</a>
+            <a href="https://www.tiktok.com/@thanghenhaynhot?_r=1&_t=ZS-94GbliF5zIz" class="link-button tt" target="_blank">TikTok</a>
+            <a href="https://youtube.com/@cruxdihatdao?si=q3SUXpLa82vjVGrW" class="link-button yt" target="_blank">YouTube</a>
+        </div>
+    </div>
+
+</body>
+</html>
